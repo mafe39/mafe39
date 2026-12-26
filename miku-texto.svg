@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 298" width="248" height="298" role="img" aria-labelledby="title">
+<title id="title">Hatsune Miku · arte em caracteres Unicode</title>
+<style>
+text {font-family:"Segoe UI Symbol","DejaVu Sans","Apple Symbols","Noto Sans Symbols 2",sans-serif;font-size:14px;text-anchor:middle}
+.hair {fill:#39c5bb}
+.body {fill:#24292f}
+.join {fill:url(#edge)}
+.outfit {stop-color:#24292f}
+@media (prefers-color-scheme:dark){.body{fill:#e6edf3}.outfit{stop-color:#e6edf3}}
+</style>
+<defs><linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="120" x2="128"><stop class="outfit" offset=".5"/><stop offset=".5" stop-color="#39c5bb"/></linearGradient></defs>
+<text y="14"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣲⡒⡉⢉⢳⣿⡀</tspan><tspan class="hair" x="156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="28"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣧⣏⢿⣢⣇⣿⡾⣆⠀</tspan><tspan class="hair" x="172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="42"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡿⣟⠉⠉⡿⠿⠐⣿⣆⠀</tspan><tspan class="hair" x="180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="56"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢱</tspan><tspan class="body" x="108 116 124 132 140 148">⢈⣱⣞⡡⠂⡀</tspan><tspan class="hair" x="156 164 172 180 188 196 204 212 220 228 236 244">⠈⢿⢷⡄⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="70"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⢸</tspan><tspan class="body" x="108 116 124 132 140 148 156">⢫⡟⠑⣴⢔⣃⠀</tspan><tspan class="hair" x="164 172 180 188 196 204 212 220 228 236 244">⠀⠑⢭⣂⢆⡀⠀⠀⠀⠀⠀</tspan></text>
+<text y="84"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⡿⡿</tspan><tspan class="body" x="108 116 124 132 140 148 156">⣼⡇⡔⡗⢻⣿⠃</tspan><tspan class="hair" x="164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠑⠻⠭⢷⣒⠢⡀⠀</tspan></text>
+<text y="98"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84">⠀⠀⠀⠀⠀⠀⠀⣀⡴⠞⣡</tspan><tspan class="body" x="92 100 108 116 124 132 140 148 156">⢣⣇⣿⡷⠹⡅⠸⣿⡄</tspan><tspan class="hair" x="164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⢸⠷⡽⡄</tspan></text>
+<text y="112"><tspan class="hair" x="4 12 20 28 36 44 52 60">⠀⠀⠀⣀⡤⢒⡭⠛</tspan><tspan class="body" x="68 76 84 92 100 108 116 124 132 140 148 156">⢊⢉⣴⠟⠁⡼⠁⠀⠣⠀⣿⣇</tspan><tspan class="hair" x="164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⢸⠀⢹⡇</tspan></text>
+<text y="126"><tspan class="hair" x="4 12 20 28 36 44">⠀⣔⣩⡻⠕⠁</tspan><tspan class="body" x="52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172">⠀⠛⣟⣫⣽⣦⣼⣷⣀⣤⣤⣇⠘⣿⡀⠀</tspan><tspan class="hair" x="180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠈⠀⠀⠼</tspan></text>
+<text y="140"><tspan class="hair" x="4 12 20 28 36">⠀⣿⠟⠀⠀</tspan><tspan class="body" x="44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172">⠀⠀⠀⠈⠻⢿⣿⣿⣿⣿⣿⣿⣿⣾⠟⠁⠀</tspan><tspan class="hair" x="180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⢠⠀⠀⠀⠠</tspan></text>
+<text y="154"><tspan class="hair" x="4 12 20 28">⣾⡏⠄⠀</tspan><tspan class="body" x="36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156">⠀⠀⠀⠀⠀⠀⠀⢻⠊⣉⠉⠛⢻⠉⠀⠀</tspan><tspan class="hair" x="164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⢠⡧⠄⣠⠄⠀</tspan></text>
+<text y="168"><tspan class="hair" x="4 12 20 28">⠸⣧⠀⠀</tspan><tspan class="body" x="36 44 52 60 68 76 84 92 100 108 116 124 132 140 148">⠀⠀⠀⠀⠀⠀⠀⠈⣿⣿⣤⣤⠎⠀⠀</tspan><tspan class="hair" x="156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⡰⡫⣊⠔⠁⠀⠀</tspan></text>
+<text y="182"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92">⠀⠱⡡⡀⠀⠀⠀⠀⠀⠈⠢⢀</tspan><tspan class="body" x="100 108 116 124 132 140">⢹⣿⣿⡟⠀⠀</tspan><tspan class="hair" x="148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⣀⣼⡴⠋⠁⠀⠀⠀⠀</tspan></text>
+<text y="196"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100">⠀⠀⠱⡈⠢⢀⠀⠀⠀⠀⠀⠀⠙</tspan><tspan class="body" x="108 116">⣿⣿</tspan><tspan class="join" x="124">⡧</tspan><tspan class="hair" x="132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠤⣤⣤⢶⡶⠛⡡⠊⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="210"><tspan class="hair" x="4 12 20 28 36 44 52 60 68 76 84 92 100">⠀⠀⠀⠈⠐⠀⠉⠁⠐⠤⠤⠤⣤</tspan><tspan class="body" x="108 116">⣿⣿</tspan><tspan class="join" x="124">⡏</tspan><tspan class="hair" x="132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠉⠀⠀⠥⠄⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="224"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="238"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⠋⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="252"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡟⠀⢸⣷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="266"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⡇⠀⢸⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="280"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⣷⠀⢿⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+<text y="294"><tspan class="body" x="4 12 20 28 36 44 52 60 68 76 84 92 100 108 116 124 132 140 148 156 164 172 180 188 196 204 212 220 228 236 244">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⡿⠃⠀⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan></text>
+</svg>
